@@ -1036,7 +1036,7 @@ img{max-width:100%;display:block}
 .hero__image{display:block;width:100%;max-width:420px;height:auto;margin:0 auto clamp(22px,4vw,30px)}
 .bonus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.bonus-card{overflow:hidden;border:1px solid var(--border);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh);text-align:center;padding:12px 12px 16px}.bonus-card__art{width:100%;aspect-ratio:3 / 2;margin:0 0 13px;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,#fff1ed,#fff9e8 58%,#eef2ff);display:grid;place-items:center}.bonus-card__art img{display:block;width:100%;height:100%;object-fit:cover}.bonus-card h4{margin:0 0 7px;color:var(--black);font-family:'Poppins',sans-serif;font-size:.96rem;line-height:1.35}.bonus-card p{margin:0;color:var(--gray-text);font-size:.85rem;line-height:1.55}
 @media(max-width:680px){.bonus-grid{grid-template-columns:1fr;gap:12px}.bonus-card{padding:12px 12px 15px}}
-.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.testimonial-card{height:100%;padding:22px;border:1px solid var(--border);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:flex-start}.testimonial-card__label{display:inline-flex;padding:6px 9px;border-radius:999px;background:#fff0eb;color:#b71c1c;font-size:.68rem;font-weight:800;letter-spacing:.035em;text-transform:uppercase}.testimonial-card blockquote{margin:15px 0 20px;color:var(--black);font-size:.96rem;line-height:1.65;flex:1}.testimonial-card__source{margin:0;color:var(--gray-text);font-size:.8rem;font-weight:700}.testimonial-note{margin:-18px auto 24px;text-align:center;color:var(--gray-text);font-size:.85rem}
+.testimonial-card__title{margin:0;color:var(--black);font-family:'Poppins',sans-serif;font-size:.9rem;font-weight:700;line-height:1.4}.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.testimonial-card{height:100%;padding:22px;border:1px solid var(--border);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:flex-start}.testimonial-card__label{display:inline-flex;padding:6px 9px;border-radius:999px;background:#fff0eb;color:#b71c1c;font-size:.68rem;font-weight:800;letter-spacing:.035em;text-transform:uppercase}.testimonial-card blockquote{margin:15px 0 20px;color:var(--black);font-size:.96rem;line-height:1.65;flex:1}.testimonial-card__source{margin:0;color:var(--gray-text);font-size:.8rem;font-weight:700}.testimonial-note{margin:-18px auto 24px;text-align:center;color:var(--gray-text);font-size:.85rem}
 .testimonial-card{display:block;overflow:hidden;padding:0}.testimonial-card__copy{padding:14px 16px 12px;text-align:center}.testimonial-card__label{display:block;margin-bottom:7px;color:#b71c1c;font-size:.66rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.testimonial-card__quote{margin:0;color:var(--black);font-size:.91rem;font-weight:600;line-height:1.5}.testimonial-photo{margin:0}.testimonial-photo img{display:block;width:100%;height:auto;aspect-ratio:4 / 5;object-fit:contain;background:#fff}
 @media(max-width:680px){.testimonial-grid{grid-template-columns:1fr}}
 @media(max-width:680px){.feature-grid{grid-template-columns:1fr}.feature-card{text-align:left;display:grid;grid-template-columns:48px 1fr;column-gap:12px;align-items:center;padding:16px}.feature-card__icon{width:44px;height:44px;grid-row:span 2;margin:0}.feature-card__icon svg{width:34px;height:34px}.feature-card h3{margin:0}.feature-card p{font-size:.88rem}}
@@ -1156,22 +1156,22 @@ img{max-width:100%;display:block}
 
 
 
-<section class="section section--tint" aria-labelledby="t-testimonios">
+<section class="section section--tint" aria-labelledby="t-experiencias">
   <div class="wrap wrap--wide">
     <div class="sec-head">
-      <h2 class="sec-title vis" id="t-testimonios" data-reveal="">Opiniones de familias y docentes</h2>
+      <h2 class="sec-title vis" id="t-experiencias" data-reveal="">Experiencias de práctica</h2>
     </div>
     <div class="testimonial-grid">
       <article class="testimonial-card vis" data-reveal="">
-        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“A mi hijo le encanta practicar las letras con estas fichas.”</p></div>
+        <div class="testimonial-card__copy"><h3 class="testimonial-card__title">Práctica de letras en casa</h3></div>
         <figure class="testimonial-photo"><img src="testimonios/testimonio-practica-letras.webp" alt="Ficha con letras para practicar caligrafía en un cuaderno" loading="lazy" decoding="async"></figure>
       </article>
       <article class="testimonial-card vis" data-reveal="" style="transition-delay:60ms">
-        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“Las actividades son fáciles de seguir y podemos practicar en casa.”</p></div>
+        <div class="testimonial-card__copy"><h3 class="testimonial-card__title">Ejercicios de escritura cursiva</h3></div>
         <figure class="testimonial-photo"><img src="testimonios/testimonio-escritura-cursiva.webp" alt="Mano practicando escritura cursiva en una hoja rayada" loading="lazy" decoding="async"></figure>
       </article>
       <article class="testimonial-card vis" data-reveal="" style="transition-delay:120ms">
-        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“Ahora la práctica de escritura es más entretenida para mi hijo.”</p></div>
+        <div class="testimonial-card__copy"><h3 class="testimonial-card__title">Caligrafía en el cuaderno</h3></div>
         <figure class="testimonial-photo"><img src="testimonios/testimonio-caligrafia-cuaderno.webp" alt="Persona practicando letras en un cuaderno de caligrafía" loading="lazy" decoding="async"></figure>
       </article>
     </div>
